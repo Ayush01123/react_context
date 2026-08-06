@@ -4,6 +4,7 @@ import { useContext, createContext , useState} from 'react'
 
 export function AppProvider({children}) {
    const [theme,setTheme] = useState("black");
+   
    const [txtcolor,setTxtcolor] = useState("white")
    const[user,setUser] = useState({
     name:"Kira",
